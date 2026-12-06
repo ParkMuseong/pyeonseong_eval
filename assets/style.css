@@ -5,14 +5,14 @@
   /* 에디토리얼(방송·뉴스룸) 팔레트 — 종이 톤 + 잉크 + 가는 괘선 */
   --ink: #211c14;          /* 따뜻한 먹색 */
   --ink-soft: #4a443a;
-  --muted: #908a7b;
-  --line: #e4dccb;         /* 종이 위 가는 괘선 */
-  --line-soft: #efe8d9;
+  --muted: #6a6454;        /* AA 4.5:1 이상(종이·옅은 면 모두) */
+  --line: #dde1e4;         /* 가는 괘선 */
+  --line-soft: #eaedef;
   --rule: #211c14;         /* 강한 괘선(헤드라인 밑줄) */
-  --paper: #f3ecdc;        /* 페이지 바탕 — 따뜻한 종이 */
-  --paper-2: #eae1cd;      /* 옅은 면 */
-  --surface: #fcf7ec;      /* 카드/표 바탕 — 밝은 종이 */
-  --surface-2: #fffdf7;    /* 가장 밝은 면(입력/모달) */
+  --paper: #eef0f1;        /* 페이지 바탕 — 중립 회백 */
+  --paper-2: #e3e7ea;      /* 옅은 면 */
+  --surface: #fafbfb;      /* 카드/표 바탕 */
+  --surface-2: #ffffff;    /* 가장 밝은 면(입력/모달) */
   --amber: #9a6a2f;        /* 보조 강조(오커) */
   --amber-soft: #f2e8d3;
   --green: #2f5d44;        /* 주 강조(딥 그린) */
@@ -52,8 +52,8 @@ body {
   background-color: var(--paper);
   /* 미세한 종이 질감(그레인) + 은은한 결 + 따뜻한 비네팅 */
   background-image:
-    radial-gradient(120% 90% at 50% -10%, rgba(255, 252, 243, 0.9), rgba(255, 252, 243, 0) 42%),
-    radial-gradient(140% 120% at 50% 120%, rgba(120, 92, 44, 0.07), rgba(120, 92, 44, 0) 46%),
+    radial-gradient(120% 90% at 50% -10%, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0) 42%),
+    radial-gradient(140% 120% at 50% 120%, rgba(30, 40, 50, 0.05), rgba(30, 40, 50, 0) 46%),
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23p)' opacity='0.04'/%3E%3C/svg%3E");
   background-attachment: fixed, fixed, scroll;
   line-height: 1.62;
@@ -88,7 +88,7 @@ a { color: inherit; }
   box-shadow: 0 1px 0 rgba(33, 28, 20, 0.18), var(--sh-sm);
   position: sticky;
   top: 0;
-  background: rgba(250, 246, 237, 0.86);
+  background: rgba(250, 251, 251, 0.86);
   -webkit-backdrop-filter: saturate(1.15) blur(10px);
   backdrop-filter: saturate(1.15) blur(10px);
   z-index: 40;
@@ -427,7 +427,7 @@ table.eval tbody td.total-cell {
 }
 table.eval tbody tr.work-top td { border-top: 2px solid #d4d4d8; }
 table.eval tbody tr.clickable { cursor: pointer; }
-table.eval tbody tr.clickable:hover td { background: #fbfaf7; }
+table.eval tbody tr.clickable:hover td { background: #f6f7f8; }
 table.eval tbody td.tag { font-size: 12px; color: var(--ink-soft); white-space: nowrap; }
 .pill {
   display: inline-block;
@@ -528,8 +528,8 @@ table.long tr.detail td {
 .reason-box {
   margin-top: 16px;
   background: var(--amber-soft);
-  border-left: 3px solid var(--amber);
-  border-radius: 0 8px 8px 0;
+  border: 1px solid #e3d3b3;
+  border-radius: 8px;
   padding: 12px 14px;
   font-size: 13px;
   color: #5b3a12;

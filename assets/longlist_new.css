@@ -56,7 +56,7 @@
 .prom-chip {
   display: inline-block;
   font-family: inherit;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.02em;
   padding: 2px 8px;
@@ -115,7 +115,6 @@ table.long tbody td.c-title .chev { color: var(--muted); font-size: 9px; margin-
 
 /* 펼친 행 강조 */
 table.long tbody tr.row.open td { background: var(--green-soft); }
-table.long tbody tr.row.open td.c-title { box-shadow: inset 3px 0 0 var(--green); }
 
 /* ---- 그룹 배지: 컬러 도트 + 차분한 텍스트(레인보우 지양) ---- */
 .gp {
@@ -145,7 +144,7 @@ table.long tbody tr.row.open td.c-title { box-shadow: inset 3px 0 0 var(--green)
 /* 신규(검증반영) 배지 — 앰버 솔리드(절제) */
 .src-new {
   display: inline-block;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.02em;
   padding: 1px 7px;
@@ -194,6 +193,7 @@ td.c-src .src-tag.new { color: var(--amber); font-weight: 700; }
   text-align: right;
 }
 .lle-hint b { color: var(--ink-soft); }
+.lle-hint b.new-badge { color: #fff; }
 .dot-sep { display: inline-block; }
 .dot-sep::before { content: "·"; margin: 0 7px; color: var(--line); }
 
