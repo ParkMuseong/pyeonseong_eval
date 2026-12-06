@@ -39,7 +39,7 @@
 .kind-tab.active { background: var(--green); color: #fff; }
 
 .gf-actions { display: flex; align-items: center; gap: 14px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line-soft); }
-.gf-actions .hint { font-size: 11.5px; color: var(--muted); }
+.gf-actions .hint { font-size: 12.5px; color: var(--muted); }
 .gf-actions .sync-status { margin-left: auto; }
 
 /* ---- 건의 목록 ---- */
